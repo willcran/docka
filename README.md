@@ -14,7 +14,7 @@ See it on GNOME Extensions - [Docka](https://extensions.gnome.org/extension/1027
 A fork of [Dock Express](https://github.com/fthx/dock-express) by fthx, with some modifications to ensure compatibility with future GNOME versions.
 
 ## Changes being made
-- Full compatibility with GNOME 50.
+- Full compatibility with GNOME 51.
 
 
 
